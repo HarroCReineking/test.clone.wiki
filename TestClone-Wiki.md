@@ -1,5 +1,3 @@
-# TestClone Wiki
-
 Welcome to the **TestClone** wiki! This wiki provides comprehensive documentation for the TestClone API project — a .NET 10 / ASP.NET Core RESTful API that demonstrates clean architecture principles.
 
 ## What Is TestClone?
